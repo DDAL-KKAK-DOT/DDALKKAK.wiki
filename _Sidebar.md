@@ -9,7 +9,7 @@
 
 ## 발표
 - [1️⃣ MVP 정의서](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/MVP-%EC%A0%95%EC%9D%98%EC%84%9C)
-- [2️⃣ 중간 보고서]()
+- [2️⃣ 중간 보고서](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EC%A4%91%EA%B0%84-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 - [3️⃣ 최종 보고서]()
 
 ## 회의록
