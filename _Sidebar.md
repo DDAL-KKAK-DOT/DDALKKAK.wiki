@@ -1,5 +1,5 @@
 # DDALKKAK
-- [🏠 홈]()
+- [🏠 홈](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki)
 - [📌 주요 기능]()
 
 ## 팀
