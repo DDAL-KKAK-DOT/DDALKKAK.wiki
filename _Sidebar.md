@@ -3,9 +3,9 @@
 - [📌 주요 기능]()
 
 ## 팀
-- [👊 팀 소개](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
+- [👆🏻 팀 소개](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [⛳️ 그라운드 룰](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [🦕 컨벤션](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [💡 컨벤션](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 발표
 - [1️⃣ MVP 정의서](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/MVP-%EC%A0%95%EC%9D%98%EC%84%9C)
