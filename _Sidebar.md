@@ -8,7 +8,7 @@
 - [🦕 컨벤션](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 발표
-- [🎤 MVP]()
+- [🎤 MVP](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/MVP-%EC%A0%95%EC%9D%98%EC%84%9C)
 - [🎤 중간 데모 발표]()
 
 ## 회의록
