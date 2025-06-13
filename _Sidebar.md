@@ -17,4 +17,4 @@
 - [[민지] React Hook Form을 활용한 폼데이터 관리](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-React-Hook-Form%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%8F%BC%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B4%80%EB%A6%AC)
 - [[상현] NginX와 Certbot으로 FastAPI에 HTTPS 쉽게 적용하기](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-NginX%EC%99%80-Certbot%EC%9C%BC%EB%A1%9C-FastAPI%EC%97%90-HTTPS-%EC%89%BD%EA%B2%8C-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [[상현] OCI(Oracle Cloud Infrastructure) Security Group과 UFW 설정하기](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-OCI(Oracle-Cloud-Infrastructure)-Security-Group%EA%B3%BC-UFW-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
-- [[하은] Git Actions을 통한 자동 merge CI 세팅 전략]()
+- [[하은] Git Actions을 통한 자동 merge CI 세팅 전략](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-Git-Actions%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9E%90%EB%8F%99-merge-CI-%EC%84%B8%ED%8C%85-%EC%A0%84%EB%9E%B5)
