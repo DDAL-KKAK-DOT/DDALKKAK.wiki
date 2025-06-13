@@ -16,6 +16,9 @@
 - 공통 입력 요소를 추상화하여, 다양한 폼 필드에서 재사용 가능하도록 설계
 - `ResumeForm.tsx`는 `useForm()`으로 리액트 훅 폼을 초기화하고, 각 필드 컴포넌트를 등록하여 관리
 
+![image](https://github.com/user-attachments/assets/de6ecc77-1ba4-4046-995f-896882795d55)
+
+
 <br/>
 
 ## ✨ 주요 코드 스니펫
