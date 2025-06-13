@@ -1,4 +1,4 @@
-작성자: 나상현
+>작성자: 나상현
 <br/>HTTPS 통신을 위한 SSL 인증서 발급(Certbot & Let's Encrypt)과 NginX를 통한 WAS(FastAPI) 연결 가이드입니다.
 
 ---
