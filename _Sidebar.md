@@ -12,10 +12,6 @@
 - [2️⃣ 중간 데모 발표](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EC%A4%91%EA%B0%84-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C)
 - [3️⃣ 최종 발표](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EC%B5%9C%EC%A2%85-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 
-## 회의록
-- [📄 week1]()
-- [📄 week2]()
-- [📄 week3]()
-
 ## 기술 정리
-- []()
+- [[민지] 모노레포 환경에서의 Frontend CI/CD 전략]()
+- [[민지] React Hook Form을 활용한 폼데이터 관리]()
