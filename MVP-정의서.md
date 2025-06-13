@@ -1,8 +1,6 @@
-# MVP 정의서 PDF
-[팀딸깍_MVP정의서_250428.pdf](https://github.com/user-attachments/files/20718884/_MVP._250428.pdf)
-
-# 발표 영상
+# 발표 영상 및 자료
 https://youtu.be/O5bUvOflN2I?si=XY_lZ3pOjujRl4NW
+[팀딸깍_MVP정의서_250428.pdf](https://github.com/user-attachments/files/20718884/_MVP._250428.pdf)
 
 # 내용 요약
 1. **프로젝트 개요**
