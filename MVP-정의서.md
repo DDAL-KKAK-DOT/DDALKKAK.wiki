@@ -1,9 +1,9 @@
-# 발표 영상 및 자료
+# 🎤 발표 영상 및 자료
 [팀딸깍_MVP정의서_250428.pdf](https://github.com/user-attachments/files/20718884/_MVP._250428.pdf)
 
 https://youtu.be/O5bUvOflN2I?si=XY_lZ3pOjujRl4NW
 
-# 내용 요약
+# 💡 내용 요약
 ### **프로젝트 개요**
     - 프로젝트 제목: 포트폴리오 만들어줘~! 딸깍.
     - 팀명: 딸깍.
