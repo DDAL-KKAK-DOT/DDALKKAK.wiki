@@ -29,7 +29,7 @@ https://youtu.be/O5bUvOflN2I?si=XY_lZ3pOjujRl4NW
         - 프로젝트 관리: GitHub Project
         - 문서화: Notion, GitHub Wiki
         
-### **MVP 목표
+### **MVP 목표**
     - 사용자(개발자)가 입력한 외부 링크를 기반으로 AI 분석을 통해 포트폴리오 자동 생성
     - 시각화 UI 제공
     - 생성된 포트폴리오 PDF 다운로드 기능 포함
