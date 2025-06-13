@@ -1,4 +1,4 @@
-작성자: [작성자 이름 또는 닉네임]
+작성자: 나상현
 <br/>HTTPS 통신을 위한 SSL 인증서 발급(Certbot & Let's Encrypt)과 NginX를 통한 WAS(FastAPI) 연결 가이드입니다.
 
 ---
@@ -159,6 +159,10 @@ NginX가 트래픽을 전달해줄 대상인 FastAPI 애플리케이션은 8080�
 * **브라우저 테스트:**
     * 웹 브라우저를 열고 `http://ddalkkak.p-e.kr`로 접속합니다.
     * 정상적으로 설정되었다면 자동으로 `https://ddalkkak.p-e.kr`로 리다이렉트되어야 하며, 주소창에 **자물쇠(`🔒`) 아이콘**이 표시되어야 합니다.
+* `certbot` 으로 인증서 설치를 확인하는 방법!
+    * `sudo certbot certificates` 를 통해 현재 서버에 연결된 모든 도메인을 확인한다 (현재 제 개인 도메인도 함께 인증을 걸어둬서 마스킹했습니다)
+    <img width="399" alt="image" src="https://github.com/user-attachments/assets/63137fc5-db9c-4c1b-a480-6536650d62d9" />
+    
 
 ---
 
