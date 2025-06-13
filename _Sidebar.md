@@ -14,4 +14,4 @@
 
 ## 기술 정리
 - [🚀 모노레포 환경에서의 Frontend CI/CD 전략](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-Frontend-CI-CD-%EC%A0%84%EB%9E%B5)
-- [📋 React Hook Form을 활용한 폼데이터 관리]()
+- [📋 React Hook Form을 활용한 폼데이터 관리](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-React-Hook-Form%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%8F%BC%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B4%80%EB%A6%AC)
