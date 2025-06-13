@@ -1,5 +1,3 @@
-# Git Actions을 통한 자동 merge CI 세팅 전략
-
 ## 1.  개요
 
 GitHub Actions를 활용하여 Pull Request에 대한 자동 merge 기능을 구현하는 가이드입니다. 특정 조건(승인 개수, 타겟 브랜치 등)을 만족할 때 자동으로 PR을 병합하여 개발 워크플로우를 효율화할 수 있습니다.
