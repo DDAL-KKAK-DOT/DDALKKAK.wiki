@@ -13,5 +13,5 @@
 - [3️⃣ 최종 발표](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EC%B5%9C%EC%A2%85-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 
 ## 기술 정리
-- [[민지] 모노레포 환경에서의 Frontend CI/CD 전략]()
+- [🚀 모노레포 환경에서의 Frontend CI/CD 전략](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-Frontend-CI-CD-%EC%A0%84%EB%9E%B5)
 - [[민지] React Hook Form을 활용한 폼데이터 관리]()
