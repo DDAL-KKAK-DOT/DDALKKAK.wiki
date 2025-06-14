@@ -1,4 +1,3 @@
-<html><head></head><body><h1>🧪 DDALKKAK API 테스트 스위트 심층 가이드</h1>
 <blockquote>
 <p><strong>목적</strong><br>
 – 배포 이전에 핵심 로직을 자동 검증<br>
