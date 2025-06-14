@@ -7,7 +7,6 @@
 >📅 Project Period: Mar 2025 – Jun 2025<br/>
 >🏫 Team Project for Open Source Software Project Course, Chung-Ang University
 
-<br/>
 
 ## 📎 관련 링크
 
