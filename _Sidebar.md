@@ -19,3 +19,4 @@
 - [[상현] OCI(Oracle Cloud Infrastructure) Security Group과 UFW 설정하기](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-OCI(Oracle-Cloud-Infrastructure)-Security-Group%EA%B3%BC-UFW-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 - [[하은] Git Actions을 통한 자동 merge CI 세팅 전략](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-Git-Actions%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9E%90%EB%8F%99-merge-CI-%EC%84%B8%ED%8C%85-%EC%A0%84%EB%9E%B5)
 - [[예찬] 🧪 DDALKKAK Test Suite 심층 가이드](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-%F0%9F%A7%AA-DDALKKAK-Test-Suite-%EC%8B%AC%EC%B8%B5-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [[예찬] 🤖 Gemini API 연동 및 프롬프트 엔지니어링](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%95%EB%A6%AC%5D-%F0%9F%A4%96-Gemini-API-%EC%97%B0%EB%8F%99-%EB%B0%8F-%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81)
