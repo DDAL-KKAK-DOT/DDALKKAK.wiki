@@ -1,7 +1,6 @@
 # DDALKKAK
 - [🏠 홈](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki)
-- [👆🏻 팀 소개](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
-- [👏 팀 기여](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%ED%8C%80-%EA%B8%B0%EC%97%AC)
+- [👆🏻 팀 소개 및 기여](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%ED%8C%80-%EA%B8%B0%EC%97%AC)
 - [📌 주요 기능](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 - [🛠️ 기술 스택](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [🏛️ 프로젝트 구조](https://github.com/DDAL-KKAK-DOT/DDALKKAK/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
