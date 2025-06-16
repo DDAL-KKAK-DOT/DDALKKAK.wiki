@@ -28,6 +28,10 @@ MERGE_REQUIRED_APPROVALS: 3
 - 승인 수 체크가 부정확할 수 있음
 - 디버깅이 어려움
 
+https://github.com/DDAL-KKAK-DOT/DDALKKAK/pull/56
+<img width="741" alt="스크린샷 2025-06-16 오후 9 52 33" src="https://github.com/user-attachments/assets/4819e535-8263-432a-a462-f3e03b8880ea" />
+
+
 ### 방법 2: 커스텀 스크립트 + 액션 조합 ⭐ **권장**
 ```yaml
 # GitHub Script로 승인 수 직접 계산 후 조건부 병합
